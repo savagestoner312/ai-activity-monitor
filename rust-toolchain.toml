@@ -5,6 +5,6 @@
 #
 # wasm32-unknown-unknown rides along so `trunk build` works from a fresh clone.
 [toolchain]
-channel = "1.98.1"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
 targets = ["wasm32-unknown-unknown"]
